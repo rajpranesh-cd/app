@@ -1,7 +1,7 @@
 from fastapi import HTTPException, status
 from typing import List
-from ..models.user import UserRole
-from ..models.project import ProjectMemberRole
+from models.user import UserRole
+from models.project import ProjectMemberRole
 
 class PermissionChecker:
     @staticmethod
