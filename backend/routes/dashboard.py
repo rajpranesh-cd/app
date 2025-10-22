@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends
 from motor.motor_asyncio import AsyncIOMotorDatabase
 from typing import Dict, Any
 from datetime import datetime, timedelta
-from ..utils.dependencies import get_database, get_current_active_user
+from utils.dependencies import get_database, get_current_active_user
 
 router = APIRouter(prefix="/dashboard", tags=["Dashboard"])
 
