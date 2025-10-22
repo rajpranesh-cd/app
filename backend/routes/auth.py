@@ -5,10 +5,10 @@ import speakeasy
 import qrcode
 import io
 import base64
-from ..models.user import User, UserCreate, UserLogin, UserResponse, TokenResponse, UserRole
-from ..models.organization import Organization, OrganizationCreate
-from ..utils.auth import get_password_hash, verify_password, create_access_token
-from ..utils.dependencies import get_database, get_current_active_user
+from models.user import User, UserCreate, UserLogin, UserResponse, TokenResponse, UserRole
+from models.organization import Organization, OrganizationCreate
+from utils.auth import get_password_hash, verify_password, create_access_token
+from utils.dependencies import get_database, get_current_active_user
 import logging
 
 logger = logging.getLogger(__name__)
