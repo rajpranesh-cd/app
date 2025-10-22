@@ -234,7 +234,7 @@ async def forgot_password(email: str, db: AsyncIOMotorDatabase = Depends(get_dat
 @router.post("/reset-password")
 async def reset_password(token: str, new_password: str, db: AsyncIOMotorDatabase = Depends(get_database)):
     """Reset password with token"""
-    from ..utils.auth import verify_token
+    from utils.auth import verify_token as vt
     
     payload = verify_token(token)
     if not payload or payload.get("type") != "password_reset":
