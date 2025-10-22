@@ -4,7 +4,7 @@ from motor.motor_asyncio import AsyncIOMotorDatabase
 from typing import Optional
 import os
 from motor.motor_asyncio import AsyncIOMotorClient
-from .auth import verify_token
+from utils.auth import verify_token
 
 security = HTTPBearer()
 
