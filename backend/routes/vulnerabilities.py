@@ -2,13 +2,13 @@ from fastapi import APIRouter, Depends, HTTPException, status, UploadFile, File,
 from motor.motor_asyncio import AsyncIOMotorDatabase
 from typing import List, Optional
 from datetime import datetime
-from ..models.vulnerability import (
+from models.vulnerability import (
     Vulnerability, VulnerabilityCreate, VulnerabilityUpdate,
     VulnerabilityLibrary, VulnerabilitySeverity, VulnerabilityStatus
 )
-from ..utils.dependencies import get_database, get_current_active_user
-from ..utils.permissions import PermissionChecker
-from ..utils.file_handler import FileHandler
+from utils.dependencies import get_database, get_current_active_user
+from utils.permissions import PermissionChecker
+from utils.file_handler import FileHandler
 import logging
 
 logger = logging.getLogger(__name__)
