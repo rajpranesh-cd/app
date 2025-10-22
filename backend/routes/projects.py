@@ -2,11 +2,11 @@ from fastapi import APIRouter, Depends, HTTPException, status, Query
 from motor.motor_asyncio import AsyncIOMotorDatabase
 from typing import List, Optional
 from datetime import datetime
-from ..models.project import (
+from models.project import (
     Project, ProjectCreate, ProjectUpdate, ProjectMember, ProjectMemberRole
 )
-from ..utils.dependencies import get_database, get_current_active_user
-from ..utils.permissions import PermissionChecker
+from utils.dependencies import get_database, get_current_active_user
+from utils.permissions import PermissionChecker
 import logging
 
 logger = logging.getLogger(__name__)
